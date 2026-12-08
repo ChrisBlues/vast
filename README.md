@@ -1,0 +1,3 @@
+VAST est une landing page moderne développée avec HTML, CSS et JavaScript. Le projet présente une application mobile orientée gestion, analyse de données et services financiers à travers une interface responsive, des illustrations 3D immersives et une hiérarchie visuelle soignée. L'ensemble met l'accent sur la croissance des entreprises, la simplicité d'utilisation et l'expérience utilisateur.
+
+Un grand merci à Codewithsadee, formidable designer pour cette nouvelle création très réussie, non seulement su le plan du contenu, mais aussi sur celui de l'interface constitué avec des couleurs complémentaires bien venues.
